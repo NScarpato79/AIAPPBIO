@@ -1,0 +1,40 @@
+# Dati scaricati: versionare soltanto la licenza e il manifest di origine.
+/data/*
+!/data/mimic-iv-demo-2.2/
+/data/mimic-iv-demo-2.2/*
+!/data/mimic-iv-demo-2.2/LICENSE.txt
+!/data/mimic-iv-demo-2.2/SHA256SUMS.txt
+
+# Cache di Drive e file generati da notebook, CLI e training.
+/cache/
+/analisi/
+/elaborato_0322508INGINF05II/
+/elaborato_0322500142/
+/elaborato_0322508INGINF05II_0322500142/
+/results/
+/artifacts/
+
+# Ambiente, packaging e test Python.
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebook di lavoro locale.
+/elaborato_0322508INGINF05II.ipynb
+
+# Jupyter ed editor.
+.ipynb_checkpoints/
+.DS_Store
+~$*.docx
+
+# Documenti consegnati separatamente.
+Relazione_*.docx
+Relazione_*.pdf

@@ -1,0 +1,10 @@
+# Versioni dirette del runtime osservate e usate nelle verifiche.
+numpy==2.2.6
+pandas==2.2.3
+duckdb==2.0.0
+scikit-learn==1.9.1
+xgboost==3.2.0
+shap==0.51.0
+matplotlib==3.10.9
+joblib==1.6.0
+gradio==6.31.0
