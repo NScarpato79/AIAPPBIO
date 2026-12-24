@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# La query di riferimento deve conservare i byte pubblicati da MIT-LCP.
+icu24/sql/first_day_sofa.sql -text

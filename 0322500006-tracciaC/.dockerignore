@@ -1,0 +1,12 @@
+*
+!requirements.txt
+!constraints.txt
+!pyproject.toml
+!icu24/
+!tests/
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+**/*.ipynb
+**/*.pdf
+**/*.csv.gz
