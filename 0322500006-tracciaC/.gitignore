@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+data/
+output/
+*.csv.gz
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+
+# Materiali di studio e allegati separati dalla consegna del software
+/docs/
+/notebooks/
+*.ipynb
+*.pdf
+*.docx
+*.zip
+*.csv
+*.parquet
+*.duckdb
+*.html
+build/
+dist/
+*.egg-info/
